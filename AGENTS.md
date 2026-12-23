@@ -1,7 +1,7 @@
 # AGENTS.md —— 市场索引维护手册
 
 本仓库只生产一份 **DSH 插件市场索引**：人工维护 `market-list.json`，脚本生成 `index.json`。
-插件本体在各自的插件仓库（GitHub / Gitee / git），**本仓库不含任何插件源码**（`icons/` 里是展示图标）。
+插件本体在各自的插件仓库（GitHub / Gitee / git），`icons/` 里是市场展示图标。
 
 当前市场：**DSH 插件市场**（`dsh-marketplace`），索引地址
 <https://neilchenxie.github.io/dsh-marketplace/index.json>。推送到 `main` 后由
@@ -21,7 +21,7 @@
 | `.cache/repos/` | 脚本 | 远端 bare 镜像，可随时删，脚本自动重建；可用 `DSH_MARKET_REPO_CACHE` 改位置 |
 | `.github/workflows/pages.yml` | 人工 | 校验索引并发布到 GitHub Pages |
 
-六条铁律：
+五条铁律：
 
 1. **清单里不写版本号**：版本来自插件仓库 `package.json` 的 `version`，清单没有 `versions` 字段。
 2. **清单文案跟着仓库走**：`title`、`description` 以插件仓库 `locale/` 下（`zh.json`、`en.json`）的
@@ -31,8 +31,7 @@
    > 不要因为脚本或检查改成 `package.json` 的英文原文；新增插件仍按本条规则处理。
 3. **不手改 `index.json`**：所有变更都通过脚本产生，否则下一次 `update` 会把改动抹掉。
 4. **不删 `index.json` 里的旧 `versions` 条目**：那是唯一的历史与回滚记录。
-5. **不把插件源码复制进本仓库**：本仓库只描述「包在哪、什么版本、怎么展示」；`icons/` 只放图标。
-6. **公开市场只收公开可装的包**：`repository.url` 必须是 https，且匿名 `git ls-remote` 可通；
+5. **公开市场只收公开可装的包**：`repository.url` 必须是 https，且匿名 `git ls-remote` 可通；
    私有仓库无法列出/安装，不要登记。
 
 ### 命令一览

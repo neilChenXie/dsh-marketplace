@@ -1,7 +1,7 @@
 # dsh-marketplace
 
 **DSH 插件市场**：索引式 DSH 插件市场。本仓库人工只维护一份 `market-list.json`（清单），
-`index.json` 由脚本根据清单和插件仓库生成；不存放、也不同步插件源码（`icons/` 里只放展示图标）。
+`index.json` 由脚本根据清单和插件仓库生成；`icons/` 里放展示图标。
 
 - 市场标题：DSH Plugin Market / DSH 插件市场
 - 索引地址：<https://neilchenxie.github.io/dsh-marketplace/index.json>
