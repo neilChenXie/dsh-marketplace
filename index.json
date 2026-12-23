@@ -49,6 +49,40 @@
           "engines": {}
         }
       ]
+    },
+    {
+      "name": "dsh-plugin-creator",
+      "title": { "en": "DSH Plugin Creator", "zh": "DSH 组合包创建器" },
+      "description": {
+        "en": "Turns a skill repo into a DSH-marketplace bundle plugin: skeleton setup, field edits, releases and self-checks. Skills: dsh-plugin-creator.",
+        "zh": "把技能仓库改造成 DSH 市场可安装的组合包插件，涵盖骨架初始化、字段改写、发版与自检。技能：dsh-plugin-creator。"
+      },
+      "icon": "icons/dsh-plugin-creator.svg",
+      "author": "谢晨",
+      "homepage": "https://github.com/neilChenXie/dsh-marketplace",
+      "repository": {
+        "url": "https://github.com/neilChenXie/dsh-marketplace",
+        "directory": "plugin-creator-skills"
+      },
+      "ref": "main",
+      "metadata": {
+        "category": "workflow",
+        "labels": ["skills"],
+        "keywords": ["dsh-plugin", "skills", "plugin-creator"]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798042212,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/neilChenXie/dsh-marketplace",
+            "commit": "2232bff00467b3ba3d822a7bf973b06719f74ade",
+            "path": "plugin-creator-skills"
+          },
+          "engines": {}
+        }
+      ]
     }
   ]
 }

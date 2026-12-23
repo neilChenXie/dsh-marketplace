@@ -12,6 +12,7 @@
 | 插件 | 包名 | 来源 | 说明 |
 |---|---|---|---|
 | All Agent Browser Control / 全智能体浏览器控制桥 | `dsh-browser` | <https://gitee.com/xiechen121/all-agent-one-browser> 子目录 `agents/dsh/dsh-browser-control`，`ref: main` | 纯工具插件（不含技能），通过浏览器扩展提供 `browser_*` 工具；需先加载配套扩展 |
+| DSH Plugin Creator / DSH 组合包创建器 | `dsh-plugin-creator` | <https://github.com/neilChenXie/dsh-marketplace> 子目录 `plugin-creator-skills`，`ref: main` | 技能组合包，含 `dsh-plugin-creator` 技能：把技能仓库改造成 DSH 市场可安装的组合包插件 |
 
 ## 一、结构
 
@@ -20,6 +21,7 @@ dsh-marketplace/
 ├─ market-list.json           ★ 人工维护：展示字段 + 仓库 + ref（不写版本）
 ├─ index.json                 脚本生成物：build-index.mjs 从清单 + 插件仓库生成，别手改
 ├─ icons/icon.svg            索引引用的图标（相对 index.json 解析）
+├─ plugin-creator-skills/    dsh-plugin-creator 组合包源码（自营插件）
 ├─ scripts/
 │  ├─ update.mjs              ★ 一条命令：inspect → build-index → validate-index
 │  ├─ inspect-repo.mjs        看清单指向的仓库：提交、骨架、技能、问题
