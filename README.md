@@ -19,7 +19,7 @@
 dsh-marketplace/
 ├─ market-list.json           ★ 人工维护：展示字段 + 仓库 + ref（不写版本）
 ├─ index.json                 脚本生成物：build-index.mjs 从清单 + 插件仓库生成，别手改
-├─ icons/dsh-browser.png      索引引用的图标（相对 index.json 解析）
+├─ icons/icon.svg            索引引用的图标（相对 index.json 解析）
 ├─ scripts/
 │  ├─ update.mjs              ★ 一条命令：inspect → build-index → validate-index
 │  ├─ inspect-repo.mjs        看清单指向的仓库：提交、骨架、技能、问题
