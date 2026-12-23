@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Plugin Creator",
+    "description": "Turns a skill repo into a DSH-marketplace bundle plugin: skeleton setup, field edits, releases and self-checks. Skills: dsh-plugin-creator."
+  }
+}

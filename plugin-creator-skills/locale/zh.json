@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH 组合包创建器",
+    "description": "把技能仓库改造成 DSH 市场可安装的组合包插件，涵盖骨架初始化、字段改写、发版与自检。技能：dsh-plugin-creator。"
+  }
+}

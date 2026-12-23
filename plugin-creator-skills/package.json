@@ -1,0 +1,27 @@
+{
+  "name": "dsh-plugin-creator",
+  "version": "1.0.0",
+  "description": "把技能仓库改造成 DSH 市场可安装的组合包插件，涵盖骨架初始化、字段改写、发版与自检。技能：dsh-plugin-creator。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "skills/",
+    "locale/",
+    "cordis.patch.yml",
+    "icon.svg"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "author": "谢晨",
+  "license": "MIT",
+  "private": false
+}

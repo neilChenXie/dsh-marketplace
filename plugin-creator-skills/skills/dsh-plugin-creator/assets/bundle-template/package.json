@@ -1,0 +1,27 @@
+{
+  "name": "<包名>",
+  "version": "1.0.0",
+  "description": "来自 <包名> 仓库的技能集合：COMS 工时补填、PPT 大纲与出图，装上即可在任何会话里调用。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "skills/",
+    "locale/",
+    "cordis.patch.yml",
+    "icon.svg"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "author": "<作者>",
+  "license": "MIT",
+  "private": false
+}
