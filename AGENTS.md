@@ -3,8 +3,8 @@
 本仓库只生产一份 **DSH 插件市场索引**：人工维护 `market-list.json`，脚本生成 `index.json`。
 插件本体在各自的插件仓库（GitHub / Gitee / git），**本仓库不含任何插件源码**（`icons/` 里是展示图标）。
 
-当前市场：**晨的 DSH 插件市场**（`chen-dsh-marketplace`），索引地址
-<https://neilchenxie.github.io/chen-dsh-marketplace/index.json>。推送到 `main` 后由
+当前市场：**DSH 插件市场**（`dsh-marketplace`），索引地址
+<https://neilchenxie.github.io/dsh-marketplace/index.json>。推送到 `main` 后由
 `.github/workflows/pages.yml` 校验并发布 `index.json` 与 `icons/` 到 GitHub Pages。
 
 本文件有两部分：**第 1 节 新增插件**（用户给了一个 git 链接）、**第 2 节 更新插件**。

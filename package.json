@@ -1,9 +1,9 @@
 {
-  "name": "chen-dsh-marketplace",
+  "name": "dsh-marketplace",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "个人 DSH 插件市场索引：market-list.json 手工维护，build-index.mjs 生成 index.json。",
+  "description": "DSH 插件市场索引：market-list.json 手工维护，build-index.mjs 生成 index.json。",
   "license": "MIT",
   "author": "Chen Xie",
   "scripts": {

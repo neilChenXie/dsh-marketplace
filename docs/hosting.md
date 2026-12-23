@@ -14,7 +14,7 @@
 
 本仓库的索引发布在：
 
-<https://neilchenxie.github.io/chen-dsh-marketplace/index.json>
+<https://neilchenxie.github.io/dsh-marketplace/index.json>
 
 仓库是公开的；`.github/workflows/pages.yml` 在每次 push 到 `main`（或手动触发）时：
 
@@ -40,7 +40,7 @@
 ```nginx
 server {
   listen 8088;
-  root /srv/chen-dsh-marketplace;
+  root /srv/dsh-marketplace;
   location = /index.json { add_header Cache-Control "no-store"; }
 }
 ```

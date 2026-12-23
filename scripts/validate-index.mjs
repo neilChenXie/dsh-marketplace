@@ -2,7 +2,7 @@
 /**
  * 用 DSH 自带的索引校验器预检仓库根的 index.json。
  *
- *   node scripts/validate-index.mjs --index-url https://neilchenxie.github.io/chen-dsh-marketplace/index.json
+ *   node scripts/validate-index.mjs --index-url https://neilchenxie.github.io/dsh-marketplace/index.json
  *
  * 校验器来自 DSH 运行时（@deepseek-ai/dsh-plugin-market-index），自动在
  * $DSH_HOME/profiles/*\/node_modules 里找；找不到时退回等价的内置检查并明确提示。

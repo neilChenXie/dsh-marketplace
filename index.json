@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "title": { "en": "Chen's DSH Plugin Market", "zh": "晨的 DSH 插件市场" },
+  "title": { "en": "DSH Plugin Market", "zh": "DSH 插件市场" },
   "description": {
-    "en": "Personal DSH bundles published as git-installable packages.",
-    "zh": "个人 DSH 组合包市场：技能以 git 包形式发布，市场只维护清单。"
+    "en": "DSH bundles published as git-installable packages.",
+    "zh": "DSH 组合包市场：技能以 git 包形式发布，市场只维护清单。"
   },
   "metadata": {
     "categories": {

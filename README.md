@@ -1,10 +1,10 @@
-# chen-dsh-marketplace
+# dsh-marketplace
 
-**晨的 DSH 插件市场**：索引式 DSH 插件市场。本仓库人工只维护一份 `market-list.json`（清单），
+**DSH 插件市场**：索引式 DSH 插件市场。本仓库人工只维护一份 `market-list.json`（清单），
 `index.json` 由脚本根据清单和插件仓库生成；不存放、也不同步插件源码（`icons/` 里只放展示图标）。
 
-- 市场标题：Chen's DSH Plugin Market / 晨的 DSH 插件市场
-- 索引地址：<https://neilchenxie.github.io/chen-dsh-marketplace/index.json>
+- 市场标题：DSH Plugin Market / DSH 插件市场
+- 索引地址：<https://neilchenxie.github.io/dsh-marketplace/index.json>
 - 托管方式：GitHub Pages（`.github/workflows/pages.yml` 只发布 `index.json` 与 `icons/`）
 
 当前收录：
@@ -16,7 +16,7 @@
 ## 一、结构
 
 ```
-chen-dsh-marketplace/
+dsh-marketplace/
 ├─ market-list.json           ★ 人工维护：展示字段 + 仓库 + ref（不写版本）
 ├─ index.json                 脚本生成物：build-index.mjs 从清单 + 插件仓库生成，别手改
 ├─ icons/dsh-browser.png      索引引用的图标（相对 index.json 解析）
@@ -52,7 +52,7 @@ node scripts/serve-index.mjs
 ## 三、在 DSH 里使用
 
 1. 在 DSH 的「发现 → 管理索引源」添加索引地址
-   `https://neilchenxie.github.io/chen-dsh-marketplace/index.json`（或刷新已有索引源，缓存 10 分钟）；
+   `https://neilchenxie.github.io/dsh-marketplace/index.json`（或刷新已有索引源，缓存 10 分钟）；
 2. 在市场中安装 `dsh-browser`；
 3. 重启 DSH 后生效（市场不支持原地升级：升级时先卸载再安装）。
 

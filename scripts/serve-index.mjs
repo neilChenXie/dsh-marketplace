@@ -22,9 +22,9 @@ const server = createServer((request, response) => {
   const origin = `http://${request.headers.host ?? `${host}:${port}`}`
   const path = decodeURIComponent(new URL(request.url ?? '/', origin).pathname)
   if (path === '/' ) {
-    const body = Buffer.from(`<!doctype html><meta charset="utf-8"><title>晨的 DSH 插件市场</title>
+    const body = Buffer.from(`<!doctype html><meta charset="utf-8"><title>DSH 插件市场</title>
 <body style="font:14px/1.6 system-ui;max-width:760px;margin:40px auto;padding:0 16px">
-<h1>晨的 DSH 插件市场（chen-dsh-marketplace）</h1>
+<h1>DSH 插件市场（dsh-marketplace）</h1>
 <p>清单驱动的市场索引托管。把下面这个地址加到 DSH「发现 → 添加索引源」：</p>
 <p><code>${origin}/index.json</code></p>
 <ul><li><a href="/index.json">index.json</a></li></ul>
