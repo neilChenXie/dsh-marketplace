@@ -38,6 +38,17 @@
       },
       "versions": [
         {
+          "version": "2.0.0",
+          "publishTimestamp": 1798044409,
+          "source": {
+            "type": "git",
+            "url": "https://gitee.com/xiechen121/all-agent-one-browser",
+            "commit": "1d28667d96b22355a46deeb7e522d8f3524b0cd1",
+            "path": "agents/dsh/dsh-browser-control"
+          },
+          "engines": {}
+        },
+        {
           "version": "1.8.1",
           "publishTimestamp": 1796038589,
           "source": {
@@ -73,11 +84,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798042256,
+          "publishTimestamp": 1798043372,
           "source": {
             "type": "git",
             "url": "https://github.com/neilChenXie/dsh-marketplace",
-            "commit": "c971bde2b33fee511cdbcdd2e4c9443237debb72",
+            "commit": "9061c7e4511caca061d7cb9c388df76cc18cabaf",
             "path": "plugin-creator-skills"
           },
           "engines": {}
