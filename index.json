@@ -73,12 +73,42 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798042212,
+          "publishTimestamp": 1798042256,
           "source": {
             "type": "git",
             "url": "https://github.com/neilChenXie/dsh-marketplace",
-            "commit": "2232bff00467b3ba3d822a7bf973b06719f74ade",
+            "commit": "c971bde2b33fee511cdbcdd2e4c9443237debb72",
             "path": "plugin-creator-skills"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "win-env-manage",
+      "title": { "en": "Windows Environment Manager", "zh": "Windows 开发环境管理" },
+      "description": {
+        "en": "Set up a Windows development environment and safely migrate large C-drive folders. Skills: c-drive-folder-mover, win-dev-env-setup.",
+        "zh": "配置 Windows 开发环境并安全迁移 C 盘大体积文件夹。技能：c-drive-folder-mover、win-dev-env-setup。"
+      },
+      "icon": "icons/win-env-manage.svg",
+      "author": "谢晨",
+      "homepage": "https://github.com/neilChenXie/win-env-manage",
+      "repository": { "url": "https://github.com/neilChenXie/win-env-manage" },
+      "ref": "main",
+      "metadata": {
+        "category": "workflow",
+        "labels": ["skills"],
+        "keywords": ["dsh-plugin", "skills", "windows", "dev-env"]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798042655,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/neilChenXie/win-env-manage",
+            "commit": "2fe9c2c8e3d6443281e8b8f04566aa62162ce12b"
           },
           "engines": {}
         }

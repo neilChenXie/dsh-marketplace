@@ -56,6 +56,26 @@
         "labels": ["skills"],
         "keywords": ["dsh-plugin", "skills", "plugin-creator"]
       }
+    },
+    {
+      "name": "win-env-manage",
+      "title": { "en": "Windows Environment Manager", "zh": "Windows 开发环境管理" },
+      "description": {
+        "en": "Set up a Windows development environment and safely migrate large C-drive folders. Skills: c-drive-folder-mover, win-dev-env-setup.",
+        "zh": "配置 Windows 开发环境并安全迁移 C 盘大体积文件夹。技能：c-drive-folder-mover、win-dev-env-setup。"
+      },
+      "icon": "icons/win-env-manage.svg",
+      "author": "谢晨",
+      "homepage": "https://github.com/neilChenXie/win-env-manage",
+      "repository": {
+        "url": "https://github.com/neilChenXie/win-env-manage"
+      },
+      "ref": "main",
+      "metadata": {
+        "category": "workflow",
+        "labels": ["skills"],
+        "keywords": ["dsh-plugin", "skills", "windows", "dev-env"]
+      }
     }
   ]
 }
